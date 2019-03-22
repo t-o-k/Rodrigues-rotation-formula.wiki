@@ -1,1 +1,3 @@
 I'm curious about where these pages end up.
+They seem to go into a repository on GitHub...
+Can this repository be browsed ?
